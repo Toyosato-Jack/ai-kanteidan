@@ -1,0 +1,4 @@
+shots/
+test/node_modules/
+test/package-lock.json
+*.zip
